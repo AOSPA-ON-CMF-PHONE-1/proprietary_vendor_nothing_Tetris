@@ -18,6 +18,9 @@ libarcsoft_high_dynamic_range.so 64
 libarcsoft_dualcam_refocus_image.so 64
 libarcsoft_dualcam_refocus_video.so 64
 libarcsoft_superportrait.so 64
+libanc_objdetection.so 64
+libanc_objdetection_impl.so 64
+vendor.mediatek.hardware.camera.isphal-V1-ndk.so 64
 libarcsoft_mf_superresolution.so 64
 libportrait_repair_apu.so 64
 libapusys.so 64
